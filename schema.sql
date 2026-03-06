@@ -1,0 +1,31 @@
+
+CREATE TABLE products (
+
+id SERIAL PRIMARY KEY,
+name VARCHAR(255),
+sku VARCHAR(100),
+price NUMERIC,
+cost NUMERIC,
+stock INTEGER,
+created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+
+);
+
+CREATE TABLE suppliers (
+
+id SERIAL PRIMARY KEY,
+name VARCHAR(255),
+email VARCHAR(255),
+phone VARCHAR(100)
+
+);
+
+CREATE TABLE purchases (
+
+id SERIAL PRIMARY KEY,
+supplier_id INTEGER,
+status VARCHAR(100),
+total NUMERIC,
+created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+
+);
